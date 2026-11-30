@@ -1,0 +1,77 @@
+{
+  "nodes": {
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796175542,
+        "narHash": "sha256-8rUxoB7/75SV63KA0QGqoZoXjBwe+6B/DMUqNqYNQBM=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "5409144a4b72ff93b247cc321890c4179be914f5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1795928076,
+        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "riichienv": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796155621,
+        "narHash": "sha256-QjqjeXLpTzHHK58hpffRE4zr6ZFXCSM+S7T9bCP0/fk=",
+        "owner": "smly",
+        "repo": "RiichiEnv",
+        "rev": "55833ac99c69f1b6ed4e3889c18f76b18073b3b2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "smly",
+        "repo": "RiichiEnv",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "nixpkgs": "nixpkgs",
+        "riichienv": "riichienv"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
